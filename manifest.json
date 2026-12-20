@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "id": "xcdtasif.sys-stats",
-  "name": "System Stats",
+  "name": "SysStats",
   "version": "1.1.0",
   "author": "xcdtasif",
   "description": "CPU %, Intel GPU %, memory % and network speed (Mbps) in the bar",
   "kinds": ["bar-widget"],
   "entryPoints": { "barWidget": "BarWidget.qml" },
   "barWidget": {
-    "displayName": "System Stats",
+    "displayName": "SysStats",
     "description": "CPU %, Intel GPU %, memory % and network speed (Mbps)",
     "category": "System",
     "allowMultiple": true,
