@@ -2,9 +2,7 @@
 
 A bar widget for the Omarchy shell that shows CPU, GPU, memory and network usage:
 
-```
-CU 009 GU 005  20-21 :: 20-12  MU 036 TS 000
-```
+![SysStats on both sides of the bar clock](assets/bar.png)
 
 | Label | Stat |
 |---|---|
