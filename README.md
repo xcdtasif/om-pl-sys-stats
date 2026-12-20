@@ -34,7 +34,7 @@ the next command puts both copies on the bar and gives each its stats:
 ```bash
 f=~/.config/omarchy/shell.json
 [ -f "$f" ] || cp "$OMARCHY_PATH/config/omarchy/shell.json" "$f"
-cp "$f" "$f.bak"
+cp "$f" "$f.bak.$(date +%Y%m%d-%H%M%S)"
 jq '.bar.layout |= (with_entries(.value |= map(select(.id != "xcdtasif.sys-stats")))
   | .centerBegin = [{"id":"xcdtasif.sys-stats","items":["cpu","gpu"]}] + (.centerBegin // [])
   | .centerEnd   = [{"id":"xcdtasif.sys-stats","items":["mem","net"]}] + (.centerEnd // []))' "$f" > "$f.tmp" && mv "$f.tmp" "$f"
@@ -62,7 +62,15 @@ omarchy plugin remove xcdtasif.sys-stats --yes
 ```
 
 `disable` takes one copy off the bar. `remove` takes the other off and deletes
-the plugin folder. The plugin keeps no other files, so nothing is left behind.
+the plugin folder. The plugin keeps no other files.
+
+Each install also saved a copy of your bar config as
+`~/.config/omarchy/shell.json.bak.<timestamp>`. These aren't part of the plugin
+and uninstall leaves them alone. Delete them once you no longer need them:
+
+```bash
+rm ~/.config/omarchy/shell.json.bak.*
+```
 
 ## Notes
 
