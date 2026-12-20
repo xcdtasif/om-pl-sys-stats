@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "xcdtasif.sys-stats",
+  "name": "System Stats",
+  "version": "1.1.0",
+  "author": "xcdtasif",
+  "description": "CPU %, Intel GPU %, memory % and network speed (Mbps) in the bar",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "System Stats",
+    "description": "CPU %, Intel GPU %, memory % and network speed (Mbps)",
+    "category": "System",
+    "allowMultiple": true,
+    "defaultSection": "centerEnd",
+    "schema": [
+      {
+        "key": "items",
+        "type": "multiselect",
+        "label": "Stats",
+        "description": "Which stats this instance shows, in order. Leave empty for all.",
+        "noSelectionText": "All stats",
+        "options": [
+          { "value": "cpu", "label": "CPU", "description": "CU: CPU usage %" },
+          { "value": "gpu", "label": "GPU", "description": "GU: Intel GPU busy %, estimated from RC6 idle residency" },
+          { "value": "mem", "label": "Memory", "description": "MU: memory usage %" },
+          { "value": "net", "label": "Network", "description": "TS: download + upload on physical interfaces, Mbps" }
+        ]
+      }
+    ]
+  }
+}
