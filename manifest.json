@@ -22,9 +22,21 @@
         "noSelectionText": "All stats",
         "options": [
           { "value": "cpu", "label": "CPU", "description": "CU: CPU usage %" },
-          { "value": "gpu", "label": "GPU", "description": "GU: Intel GPU busy %, estimated from RC6 idle residency" },
-          { "value": "mem", "label": "Memory", "description": "MU: memory usage %" },
-          { "value": "net", "label": "Network", "description": "TS: download + upload on physical interfaces, Mbps" }
+          {
+            "value": "gpu",
+            "label": "GPU",
+            "description": "GU: Intel GPU busy %, estimated from RC6 idle residency"
+          },
+          {
+            "value": "mem",
+            "label": "Memory",
+            "description": "MU: memory usage %"
+          },
+          {
+            "value": "net",
+            "label": "Network",
+            "description": "TS: download + upload on physical interfaces, Mbps"
+          }
         ]
       }
     ]

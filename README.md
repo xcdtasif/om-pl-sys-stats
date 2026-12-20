@@ -4,12 +4,12 @@ A bar widget for the Omarchy shell that shows CPU, GPU, memory and network usage
 
 ![SysStats on both sides of the bar clock](assets/bar.png)
 
-| Label | Stat |
-|---|---|
-| `CU` | CPU usage % |
-| `GU` | Intel GPU busy %, estimated from RC6 idle residency |
-| `MU` | Memory usage % |
-| `TS` | Download + upload on physical network interfaces, Mbps |
+| Label | Stat                                                   |
+| ----- | ------------------------------------------------------ |
+| `CU`  | CPU usage %                                            |
+| `GU`  | Intel GPU busy %, estimated from RC6 idle residency    |
+| `MU`  | Memory usage %                                         |
+| `TS`  | Download + upload on physical network interfaces, Mbps |
 
 Each value is three digits, capped at 999, and refreshes every 2 seconds. The
 widget reads `/proc` and `/sys` directly and starts no background processes.
@@ -75,3 +75,14 @@ rm ~/.config/omarchy/shell.json.bak.*
 - `GU` reads the Intel GPU only. On a machine without one it stays at `000`.
 - `TS` counts only interfaces backed by hardware, so traffic through tunnels
   such as Tailscale or WireGuard is not counted twice.
+
+## Formatting
+
+Markdown and JSON files are formatted with Prettier:
+
+```bash
+npx --yes prettier@3.10.3 --write .
+```
+
+Use `--check` instead of `--write` to list unformatted files without changing
+them.
