@@ -2,7 +2,7 @@
 
 A bar widget for the Omarchy shell that shows CPU, GPU, memory and network usage:
 
-![SysStats on both sides of the bar clock](assets/bar.png)
+<img src="assets/bar.png" width="357" alt="SysStats on both sides of the bar clock">
 
 | Label | Stat                                                   |
 | ----- | ------------------------------------------------------ |
