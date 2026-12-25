@@ -49,8 +49,8 @@ omarchy plugin update xcdtasif.sys-stats
 omarchy restart shell
 ```
 
-The update shows the changes and asks before applying them. Your bar layout is
-kept.
+The update shows the changes and asks before applying them. If they fill the
+screen, press `q` to get to the question. Your bar layout is kept.
 
 ## Uninstall
 
