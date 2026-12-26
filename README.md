@@ -86,3 +86,7 @@ npx --yes prettier@3.10.3 --write .
 
 Use `--check` instead of `--write` to list unformatted files without changing
 them.
+
+## License
+
+[MIT](LICENSE)
